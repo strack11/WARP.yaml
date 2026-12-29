@@ -1,3 +1,4 @@
+# warp-yaml deploy
 name = "warp-yaml"
 main = "_worker.js"
 compatibility_date = "2024-11-06"
@@ -7,6 +8,7 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "5603e315393843e084ebfb436fe4b126"
+
 
 
 
